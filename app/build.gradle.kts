@@ -22,7 +22,11 @@ fun signingValue(env: String, prop: String): String? = System.getenv(env) ?: key
 
 android {
     namespace = "dev.quackbyte.punchboard"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
         applicationId = "dev.quackbyte.punchboard"
