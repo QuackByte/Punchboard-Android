@@ -465,9 +465,9 @@ fun TimeDialog(
                         clockDialColor = pb.muted,
                         selectorColor = pb.primary,
                         timeSelectorSelectedContainerColor = pb.primary.copy(alpha = 0.18f),
-                        timeSelectorUnselectedContainerColor = pb.muted,
+                        timeSelectorContainerColor = pb.muted,
                         timeSelectorSelectedContentColor = pb.foreground,
-                        timeSelectorUnselectedContentColor = pb.foreground,
+                        timeSelectorContentColor = pb.foreground,
                     ),
                 )
                 if (problem != null) Text(problem, style = PbType.bodySmall, color = pb.destructive)
